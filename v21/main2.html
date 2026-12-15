@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+
+<body>
+    <h1>
+        Document Object Model
+    </h1>
+    <button id="btn">
+        Click Me!
+    </button>
+    <p>
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Assumenda cumque earum, distinctio sit quasi ex soluta
+        dolore! Nobis eius quos et sapiente? Nobis temporibus quas neque dolores numquam accusantium perferendis.
+    </p>
+    <script>
+        function changeappearance() {
+            document.querySelector("p").style.color = "red";
+            document.querySelector("p").style.fontSize = "30px";
+        }
+        let btn = document.getElementById("btn");
+        let para = document.querySelector("p");
+
+        btn.addEventListener('mouseover', changeappearance); {
+        };
+
+        btn.addEventListener('mouseout', function (event) {
+            console.log(event);
+            console.log("Event type: " + event.type);
+            document.querySelector("p").innerHTML = 'Button mouse out!';
+            document.querySelector("p").style.color = "black";
+        });
+    </script>
+</body>
+
+</html>

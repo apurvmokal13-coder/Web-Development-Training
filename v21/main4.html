@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Removing para after click</title>
+</head>
+
+<body>
+    <h1>
+        Removing para after click
+    </h1>
+    <button id="btn">
+        Click Me!
+    </button>
+    <p>
+        This is a simple paragraph.
+    </p>
+    <p>
+        This is another simple paragraph.
+    </p>
+    <script>
+        let btn = document.getElementById("btn");
+        btn.addEventListener("click", function () {
+            const paras = document.querySelectorAll("p");
+            let lastPara = paras[paras.length - 1];
+            lastPara.remove();
+        });
+        
+    </script>
+</body>
+
+</html>
